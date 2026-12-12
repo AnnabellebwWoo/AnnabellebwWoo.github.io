@@ -1,60 +1,119 @@
-@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Crimson+Pro:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Roboto:wght@400;700&family=Crimson+Pro:wght@400;700&display=swap');
 
-
-body{
-    margin: 0;
-    padding: 0;
-    font-family: 'Crimson Pro', serif;
-    color: #7A7C80;
-    font-size: 1.2rem;
+/* Global Reset & Base Styles */
+*, *::before, *::after {
+  box-sizing: border-box;
 }
 
-a{
-    color: #7A7C80;
-    text-decoration: underline;
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Playfair Display', serif;
+  color: #7A7C80;
+  font-size: 1.2rem;
 }
 
-/* section 1 */
-.section-1{
-    padding-top: 10vh;
-    text-align: center;
-    font-family: 'Crimson Pro', serif;
+a {
+  color: #7A7C80;
+  text-decoration: underline;
 }
 
-.section-1 p{
-    padding-bottom: 10px;
-    margin:0;
+/* Section 1 */
+.section-1 {
+  padding-top: 10vh;
+  text-align: center;
+  font-family: 'Crimson Pro', serif;
 }
 
-.section-1 h2{
-    font-size: 3rem;
-    margin-bottom: 10px;
+.section-1 p {
+  padding-bottom: 30px;
+  margin: 0;
 }
 
-/* section 2 */
-.section-2{
-    max-width: 800px;
-    padding: 1rem;
-    margin: 0 auto;
+.section-1 h2 {
+  font-family: 'Crimson Pro', serif;
+  font-size: 3rem;
+  margin-bottom: 10px;
+  font-weight: normal;
 }
 
-.section-2 h2{
-    font-size: 1.7rem;
-    margin-bottom: 10px;
+
+/* Section 2 */
+.section-2 {
+  max-width: 800px;
+  padding: 1rem;
+  margin: 0 auto;
 }
 
-.section-2 p{
-    padding-bottom: 10px;
-    width: 90%;
+.section-2 h2 {
+  font-size: 1.7rem;
+  margin-bottom: 10px;
 }
 
-.section-2 a{
-    display: inline;
+/* Target top-level bio paragraphs only, leaving timeline descriptions unaffected */
+.section-2 > p {
+  padding-bottom: 10px;
+  width: 90%;
 }
 
-/* footer */
+.section-2 a {
+  display: inline;
+}
 
-.footer{
-    text-align: center;
-    
+/* Footer */
+.footer {
+  text-align: center;
+}
+
+/* Timeline Items (Experience & Projects) */
+.section-2 ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0 0 2rem 0;
+}
+
+.timeline-item {
+  margin-bottom: 1.5rem;
+}
+
+.item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+}
+
+.item-title {
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.item-date {
+  font-size: 1rem;
+  color: #7a7c80;
+  white-space: nowrap;
+}
+
+.item-description {
+  margin: 0.3rem 0 0 1.25rem;
+  font-style: italic;
+  font-size: 1.05rem;
+  color: #555;
+  line-height: 1.4;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 600px) {
+  .item-header {
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+  
+  .item-date {
+    font-size: 0.95rem;
+  }
+
+  .section-2 > p {
+    width: 100%;
+  }
 }
