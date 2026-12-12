@@ -53,7 +53,6 @@ a {
 /* Target top-level bio paragraphs only, leaving timeline descriptions unaffected */
 .section-2 > p {
   padding-bottom: 10px;
-  width: 90%;
 }
 
 .section-2 a {
