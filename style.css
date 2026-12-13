@@ -3,7 +3,7 @@
 /* Global Reset & Base Styles */
 *, *::before, *::after {
   box-sizing: border-box;
-  background-color:rgb(238, 230, 229);
+  background-color:rgb(224, 219, 219);
 }
 
 body {
@@ -32,7 +32,7 @@ a {
 }
 
 .section-1 h2 {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Crimson Pro', serif;
   font-size: 3rem;
   margin-bottom: 10px;
   font-weight: normal;
@@ -63,6 +63,10 @@ a {
 /* Footer */
 .footer {
   text-align: center;
+}
+
+.footer a:not(:last-of-type) {
+  margin-right: 16px;
 }
 
 /* Timeline Items (Experience & Projects) */
