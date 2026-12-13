@@ -3,6 +3,7 @@
 /* Global Reset & Base Styles */
 *, *::before, *::after {
   box-sizing: border-box;
+  background-color:rgb(238, 230, 229);
 }
 
 body {
@@ -10,7 +11,7 @@ body {
   padding: 0;
   font-family: 'Playfair Display', serif;
   color: #7A7C80;
-  font-size: 1.2rem;
+  font-size: 1rem;
 }
 
 a {
@@ -31,7 +32,7 @@ a {
 }
 
 .section-1 h2 {
-  font-family: 'Crimson Pro', serif;
+  font-family: 'Playfair Display', serif;
   font-size: 3rem;
   margin-bottom: 10px;
   font-weight: normal;
@@ -96,7 +97,7 @@ a {
 .item-description {
   margin: 0.3rem 0 0 1.25rem;
   font-style: italic;
-  font-size: 1.05rem;
+  font-size: 1rem;
   color: #555;
   line-height: 1.4;
 }
